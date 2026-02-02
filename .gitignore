@@ -1,0 +1,37 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Build outputs
+dist/
+build/
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+
+# Google / cloud credentials
+/config/*.json
+*.gserviceaccount.json
+*service-account*.json
+google-services.json
+credentials.json
+
+# Private keys and passkeys
+*.key
+*.pem
+*.p12
+passkeys/
+*.passkey
